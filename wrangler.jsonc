@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "gimini-teligram-bot",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-29",
+  "workers_dev": true,
+  "kv_namespaces": [
+    {
+      "binding": "KV",
+      "id": "1252ac3ed10c4bec8b5e6f51a4651ae0"
+    }
+  ],
+  "vars": {
+    "GEMINI_MODEL": "gemini-3.5-flash-lite"
+  }
+}
